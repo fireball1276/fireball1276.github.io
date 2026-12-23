@@ -1,0 +1,79 @@
+:root {
+    --accent: #2506ad;
+    --texte: #37657a;
+    --texte-lien: #555;
+}
+
+html {
+    scroll-padding-top: 5rem;
+}
+
+body {
+    font-family: "Sora", sans-serif;
+    color: var(--texte);
+}
+
+#accueil {
+    background-image:
+        radial-gradient(circle at right, rgba(13, 110, 253, 0.3), transparent 35%),
+        radial-gradient(#aebbcd 1px, transparent 1px);
+    background-size: 100% 100%, 24px 24px;
+}
+
+.navbar {
+    background-color: #fff;
+    box-shadow: 0 0.3rem 1rem rgba(0, 0, 0, 0.1);
+    padding-block: 1rem;
+}
+
+.navbar-brand {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--texte);
+}
+
+.navbar-brand span,
+.navbar-brand:hover {
+    color: var(--accent);
+}
+
+.nav-item {
+    width: fit-content;
+}
+
+.navbar-nav .nav-link {
+    color: var(--texte-lien);
+    border-bottom: 3px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus-visible,
+.navbar-nav .nav-link.active {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+}
+
+section {
+    min-height: 80vh;
+    padding-top: 3rem;
+}
+
+.avatar-img {
+    max-width: 300px;
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25);
+}
+
+.btn {
+    background-color: var(--accent);
+    color: whitesmoke;
+}
+
+.icons-btn {
+    display: inline-block;
+    transition: transform 0.2s ease;
+}
+
+.btn:hover .icons-btn {
+    transform: translateX(3px);
+}
