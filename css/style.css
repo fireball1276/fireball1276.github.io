@@ -60,13 +60,20 @@ section {
 }
 
 .avatar-img {
-    max-width: 300px;
+    max-width: 400px;
     box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25);
 }
 
-.btn {
+.accueil-btn {
+    display: inline-block;
     background-color: var(--accent);
     color: whitesmoke;
+    border-radius: 50rem;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 0.7rem 1.5rem;
+    box-shadow: 0 7px 15px rgba(79, 70, 229, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s;
 }
 
 .icons-btn {
@@ -74,6 +81,11 @@ section {
     transition: transform 0.2s ease;
 }
 
-.btn:hover .icons-btn {
+.accueil-btn:hover .icons-btn {
     transform: translateX(3px);
+}
+
+.accueil-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 20px rgba(79, 70, 229, 0.5);
 }
