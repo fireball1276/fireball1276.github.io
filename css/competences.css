@@ -1,0 +1,50 @@
+#competences {
+    background-color: #7D00D1;
+    color: whitesmoke;
+}
+
+#competences h2 {
+    font-size: 2.5rem;
+}
+
+#competences hr {
+    border: 0px;
+    height: 4px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #e9d5ff, #a855f7);
+    opacity: 0.8;
+}
+
+.tuile {
+    width: 120px;
+    padding: 1.25rem 0.5rem;
+    margin: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #2B0047;
+    color: whitesmoke;
+    border-radius: 1rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tuile i {
+    font-size: 2.5rem;
+}
+
+.tuile:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.tuilesContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    border-radius: 1rem;
+    background-color: #6200A3;
+    justify-content: center;
+    max-width: 850px;
+    margin: 3rem auto 0;
+}
