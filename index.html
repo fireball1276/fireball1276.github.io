@@ -1,137 +1,270 @@
 <!DOCTYPE html>
 <html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfolio | Vincent Nadeau</title>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Vincent Nadeau</title>
+        <!-- Bootstrap CSS-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
 
-    <!-- BootStrap CSS-->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+        <!-- Icône Dev -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
 
-    <!-- Icône Dev -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+        <!-- CSS Sheets -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/apropos.css">
+        <link rel="stylesheet" href="css/competences.css">
+        <link rel="stylesheet" href="css/projets.css">
+    </head>
 
-    <!-- CSS Sheets -->
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/apropos.css">
-    <link rel="stylesheet" href="css/competences.css">
-</head>
+    <body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-root-margin="-85px 0px -40%" tabindex="0" class="bg-light">
 
-<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-root-margin="-85px 0px -40%" tabindex="0" class="bg-light">
-
-    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top" id="navbar">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="/">Vincent</a>
-
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
-                aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="menu">
-                <ul class="navbar-nav ms-auto gap-lg-4">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="#accueil">Accueil</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#apropos">À propos</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#competences">Compétences</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#projets">Projets</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <main>
-        <section id="accueil">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top" id="navbar">
             <div class="container">
-                <div class="row align-items-center min-vh-100">
-                    <div class="col-md-6 ps-md-5">
-                        <h1 class="display-5 fw-bold">Bonjour,<br> je suis Vincent Nadeau</h1>
-                        <p>Étudiant en informatique au cégep</p>
-                        <div class="d-flex flex-wrap gap-4">
-                            <a class="accueil-btn" href="#apropos">À propos de moi<i
-                                    class="bi bi-arrow-down-circle-fill ps-2 icons-btn"></i></a>
-                            <a class="accueil-btn" href="#projets">Mes projets<i
-                                    class="bi bi-gift-fill ps-2 icons-btn"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-md-6 text-center">
-                        <img src="media/avatar.jpg" alt="Avatar de Vincent" class="img-fluid rounded-circle avatar-img">
-                    </div>
+                <a class="navbar-brand fw-bold" href="/">Vincent</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto gap-lg-4">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#accueil">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#apropos">À propos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#competences">Compétences</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projets">Projets</a>
+                        </li>
+                    </ul>
                 </div>
             </div>
-        </section>
+        </nav>
 
-        <section id="apropos">
-            <div class="container pb-5 mt-0">
+        <main>
+            <section id="accueil">
+                <div class="container">
+                    <div class="row align-items-center min-vh-100">
+                        <div class="col-md-6 ps-md-5">
+                            <h1 class="display-5 fw-bold">Bonjour,<br> je suis Vincent Nadeau</h1>
+                            <p>Étudiant en informatique au cégep</p>
+                            <div class="d-flex flex-wrap gap-4">
+                                <a class="design-btn" href="#apropos">À propos de moi<i
+                                        class="bi bi-arrow-down-circle-fill ps-2 icons-btn"></i></a>
+                                <a class="design-btn" href="#projets">Mes projets<i
+                                        class="bi bi-gift-fill ps-2 icons-btn"></i></a>
+                            </div>
+                        </div>
+                        <div class="col-md-6 text-center">
+                            <img src="media/avatar.jpg" alt="Avatar de Vincent" class="img-fluid rounded-circle avatar-img">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="apropos">
+                <div class="container pb-5 mt-0">
+                    <div>
+                        <h2 class="text-center fw-bold mb-4"><i class="bi bi-person-fill pe-2"></i>À propos de moi</h2>
+                        <hr class="w-25 mx-auto mb-5">
+                    </div>
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-5 text-center">
+                            <img src="media/avatar-chic.jpg" alt="Avatar de Vincent" class="img-fluid avatar-img">
+                        </div>
+                        <div class="col-md-7">
+                            <div>
+                                <h3 class="fw-bold mb-0">Je suis Vincent</h3>
+                                <p class="fw-bold sous-titre">Développeur web passionné</p>
+                            </div>
+                            <div class="carte-apropos">
+                                <p>Je suis un étudiant en informatique passionné par le développement web et la création de
+                                    solutions innovantes. J'aime apprendre de nouvelles technologies et relever des défis
+                                    techniques.</p>
+                                <p>Mon objectif est de contribuer à des projets stimulants et d'améliorer continuellement
+                                    mes
+                                    compétences en programmation et en conception.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="competences">
                 <div>
-                    <h2 class="text-center fw-bold mb-4"><i class="bi bi-person-fill pe-2"></i>À propos de moi</h2>
+                    <h2 class="text-center fw-bold"><i class="bi bi-code-slash pe-2"></i>Mes compétences</h2>
                     <hr class="w-25 mx-auto mb-5">
                 </div>
-                <div class="row align-items-center g-4">
-                    <div class="col-md-5 text-center">
-                        <img src="media/avatar-chic.jpg" alt="Avatar de Vincent" class="img-fluid avatar-img">
+                <div class="tuilesContainer">
+                    <div class="tuile"><i class="devicon-csharp-plain colored"></i>C#</div>
+                    <div class="tuile"><i class="devicon-java-plain colored"></i>Java</div>
+                    <div class="tuile"><i class="devicon-javascript-plain colored"></i>JavaScript</div>
+                    <div class="tuile"><i class="devicon-css3-plain colored"></i>CSS</div>
+                    <div class="tuile"><i class="devicon-html5-plain colored"></i>HTML5</div>
+                    <div class="tuile"><i class="devicon-bootstrap-plain colored"></i>Bootstrap</div>
+                    <div class="tuile"><i class="devicon-dart-plain colored"></i>Dart</div>
+                    <div class="tuile"><i class="devicon-typescript-plain colored"></i>TypeScript</div>
+                    <div class="tuile"><i class="devicon-angularjs-plain colored"></i>Angular</div>
+                    <div class="tuile"><i class="bi bi-database"></i>SQL</div>
+                    <div class="tuile"><i class="devicon-git-plain colored"></i>Git</div>
+                    <div class="tuile"><i class="devicon-godot-plain colored"></i>Godot</div>
+                    <div class="tuile"><i class="devicon-flutter-plain colored"></i>Flutter</div>
+                    <div class="tuile"><i class="devicon-bash-plain"></i>Bash</div>
+                    <div class="tuile"><i class="bi bi-terminal-fill"></i>Batch</div>
+                </div>
+            </section>
+
+            <section id="projets">
+                <div class="container">
+                    <h2 class="text-center fw-bold mb-5"><i class="bi bi-folder-fill pe-2"></i>Mes projets</h2>
+
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-5 pb-5">
+                        <div class="col">
+                            <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                                <img src="media/capture-patientzero-mobile.png" class="card-img-top"
+                                    alt="Capture du jeu de cartes">
+                                <div class="card-body">
+                                    <h3 class="h5 card-title">PatientZero</h3>
+                                    <p class="card-text">Jeu de cartes mobile multijoueur en temps réel propulsé par
+                                        EchoRoom, avec gestion des données et de la synchronisation via Firebase et
+                                        Firestore.</p>
+                                    <span class="badge">Flutter</span>
+                                    <span class="badge">Dart</span>
+                                    <span class="badge">Firebase</span>
+                                </div>
+                                <div class="card-footer bg-white border-0 pb-3">
+                                    <a href="https://github.com/fireball1276/PatientZero" target="_blank"
+                                        class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le
+                                        projet</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                                <img src="media/capture-tableauPer-mobile.png" class="card-img-top"
+                                    alt="Capture du tableau periodique">
+                                <div class="card-body">
+                                    <h3 class="h5 card-title">Tableau Periodique</h3>
+                                    <p class="card-text">Tableau périodique interactif sur mobile permettant de simuler les
+                                        propriétés thermodynamiques et d'inspecter les orbitales de chaque élément.</p>
+                                    <span class="badge">Flutter</span>
+                                    <span class="badge">Dart</span>
+                                </div>
+                                <div class="card-footer bg-white border-0 pb-3">
+                                    <a href="https://github.com/fireball1276/TableauPeriodique" target="_blank"
+                                        class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le
+                                        projet</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                                <img src="../media/capture-edunova-site.png" class="card-img-top"
+                                    alt="Capture de site Angular - ÉduNova">
+                                <div class="card-body">
+                                    <h3 class="h5 card-title">ÉduNova</h3>
+                                    <p class="card-text">Application web créer sous Angular à l'aide de TypeScript mettant en
+                                        scène une
+                                        institution fictive d'éducation proposant des formations.</p>
+                                    <span class="badge">Angular</span>
+                                    <span class="badge">TypeScript</span>
+                                    <span class="badge">HTML</span>
+                                    <span class="badge">CSS</span>
+                                </div>
+                                <div class="card-footer bg-white border-0 pb-3">
+                                    <a href="https://github.com/fireball1276/EduNova" target="_blank"
+                                        class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le
+                                        projet</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                                <img src="../media/capture-thelastmagician-jeux.png" class="card-img-top"
+                                    alt="Capture de jeu video Godot - The Last Magician">
+                                <div class="card-body">
+                                    <h3 class="h5 card-title">The Last Magician</h3>
+                                    <p class="card-text">Jeu vidéo d'un platformer 2D développé avec le moteur Godot, mettant en
+                                        scène
+                                        un magicien dans un monde fantastique ayant la capacité d'apprendre des pouvoirs
+                                        magiques
+                                        élémentaires et de posséder des animaux de compagnie.</p>
+                                    <span class="badge">Godot</span>
+                                    <span class="badge">C#</span>
+                                </div>
+                                <div class="card-footer bg-white border-0 pb-3">
+                                    <a href="https://github.com/fireball1276/TheLastMagician" target="_blank"
+                                        class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le
+                                        projet</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                                <img src="media/capture-bowlingalley-jeux.png" class="card-img-top"
+                                    alt="Capture de jeu video Godot - BowlingAlley">
+                                <div class="card-body">
+                                    <h3 class="h5 card-title">Bowling Alley</h3>
+                                    <p class="card-text">Jeu solo de bowling 3D développé avec le moteur Godot, permettant
+                                        au joueur de lancer des boules de bowling et de faire tomber des quilles avec un
+                                        système de pointage et de physique.</p>
+                                    <span class="badge">Godot</span>
+                                    <span class="badge">C#</span>
+                                </div>
+                                <div class="card-footer bg-white border-0 pb-3">
+                                    <a href="https://github.com/fireball1276/BowlingAlley" target="_blank"
+                                        class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le
+                                        projet</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                                <img src="../media/capture-spaceshooter-jeux.png" class="card-img-top"
+                                    alt="Capture de jeu video Godot - SpaceShooter">
+                                <div class="card-body">
+                                    <h3 class="h5 card-title">Space Shooter</h3>
+                                    <p class="card-text">Jeu 2D développé avec le moteur Godot, implémentant la physique, où le
+                                        joueur
+                                        contrôle un vaisseau spatial et tire sur des astéroïdes afin de faire le plus grand
+                                        pointage.
+                                    </p>
+                                    <span class="badge">Godot</span>
+                                    <span class="badge">C#</span>
+                                </div>
+                                <div class="card-footer bg-white border-0 pb-3">
+                                    <a href="https://github.com/fireball1276/SpaceShooter" target="_blank"
+                                        class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le projet</a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <div class="col-md-7">
-                        <div>
-                            <h3 class="fw-bold mb-0">Je suis Vincent</h3>
-                            <p class="fw-bold sous-titre">Développeur web passionné</p>
-                        </div>
-                        <div class="carte-apropos">
-                            <p>Je suis un étudiant en informatique passionné par le développement web et la création de
-                                solutions innovantes. J'aime apprendre de nouvelles technologies et relever des défis
-                                techniques.</p>
-                            <p>Mon objectif est de contribuer à des projets stimulants et d'améliorer continuellement
-                                mes
-                                compétences en programmation et en conception.</p>
-                        </div>
+                    <div class="align-items-center d-flex justify-content-center">
+                        <a class="design-btn" href="html/projets.html">Voir tout les projets<i
+                                class="bi bi-arrow-right ms-2 icons-btn"></i></a>
                     </div>
                 </div>
-            </div>
-        </section>
+            </section>
+        </main>
 
-        <section id="competences">
-            <div>
-                <h2 class="text-center fw-bold"><i class="bi bi-code-slash pe-2"></i>Mes <span>compétences</span></h2>
-                <hr class="w-25 mx-auto mb-5">
-            </div>
-            <div class="tuilesContainer ">
-                <div class="tuile"><i class="devicon-csharp-plain colored"></i>C#</div>
-                <div class="tuile"><i class="devicon-java-plain colored"></i>Java</div>
-                <div class="tuile"><i class="devicon-javascript-plain colored"></i>JavaScript</div>
-                <div class="tuile"><i class="devicon-css3-plain colored"></i>CSS</div>
-                <div class="tuile"><i class="devicon-html5-plain colored"></i>HTML5</div>
-                <div class="tuile"><i class="devicon-bootstrap-plain colored"></i>Bootstrap</div>
-                <div class="tuile"><i class="devicon-dart-plain colored"></i>Dart</div>
-                <div class="tuile"><i class="devicon-typescript-plain colored"></i>TypeScript</div>
-                <div class="tuile"><i class="bi bi-database"></i>SQL</div>
-                <div class="tuile"><i class="devicon-git-plain colored"></i>Git</div>
-                <div class="tuile"><i class="devicon-godot-plain colored"></i>Godot</div>
-                <div class="tuile"><i class="devicon-flutter-plain colored"></i>Flutter</div>
-                <div class="tuile"><i class="devicon-bash-plain"></i>Bash</div>
-            </div>
-        </section>
-        <section id="projets">Projets</section>
-        <section id="contact">Contact</section>
-    </main>
-
-    <!-- Bootstrap Bundle JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-        crossorigin="anonymous"></script>
-    <script src="js/script.js"></script>
-</body>
-
+        <!-- Bootstrap Bundle JS -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+            crossorigin="anonymous"></script>
+        <script src="js/script.js"></script>
+    </body>
 </html>

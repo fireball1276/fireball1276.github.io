@@ -1,0 +1,55 @@
+#projets {
+    background-color: #f3f0ff;
+    padding-bottom: 3rem;
+}
+
+#projets h2 {
+    color: black;
+}
+
+#projets h2 i {
+    color: #6d28d9;
+}
+
+#projets .card-img-top {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+#projets .card:hover .card-img-top {
+    transform: scale(1.06);
+}
+
+/* garde la carte au-dessus de l'image zoomée */
+#projets .card-body {
+    position: relative;
+    background-color: #fff;
+}
+
+#projets .capture-mobile {
+    object-fit: contain;
+    padding: 1rem;
+    background-color: #ddd6fe;
+}
+
+#projets .card-title {
+    font-weight: 700;
+}
+
+#projets .card-footer .btn {
+    border-color: #6d28d9;
+    color: #6d28d9;
+    border-radius: 10rem;
+}
+
+#projets .card-footer .btn:hover {
+    background-color: #6d28d9;
+    color: #fff;
+}
+
+#projets .badge {
+    background-color: #ede9fe;
+    color: #5b21b6;
+    border-radius: 10rem;
+}

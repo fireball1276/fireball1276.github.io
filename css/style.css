@@ -64,7 +64,7 @@ section {
     box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25);
 }
 
-.accueil-btn {
+.design-btn {
     display: inline-block;
     background-color: var(--accent);
     color: whitesmoke;
@@ -76,16 +76,20 @@ section {
     transition: transform 0.2s ease, box-shadow 0.2s;
 }
 
-.icons-btn {
+.icons-btn, .quitterIcons-btn {
     display: inline-block;
     transition: transform 0.2s ease;
 }
 
-.accueil-btn:hover .icons-btn {
+.design-btn:hover .quitterIcons-btn {
+    transform: translateX(-5px)
+}
+
+.design-btn:hover .icons-btn {
     transform: translateX(3px);
 }
 
-.accueil-btn:hover {
+.design-btn:hover {
     transform: translateY(-3px);
     box-shadow: 0 12px 20px rgba(79, 70, 229, 0.5);
 }

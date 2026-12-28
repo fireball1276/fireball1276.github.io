@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Projets | Vincent Nadeau</title>
+
+        <!-- Bootstrap CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+
+        <!-- CSS Sheets -->
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="../css/projets.css">
+    </head>
+
+    <body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-root-margin="-85px 0px -40%" tabindex="0" class="bg-light">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top" id="navbar">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="/">Vincent</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto gap-lg-4">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html#accueil">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html#apropos">À propos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html#competences">Compétences</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="../index.html#projets">Projets</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main id="projets" class="pt-5 mt-5">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5"><i class="bi bi-folder-fill pe-2"></i>Mes projets</h2>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-5 pb-5">
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                            <img src="../media/capture-patientzero-mobile.png" class="card-img-top"
+                                alt="Capture du jeu de cartes">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">PatientZero</h3>
+                                <p class="card-text">Jeu de cartes mobile multijoueur en temps réel propulsé par EchoRoom,
+                                    avec
+                                    gestion des données et de la synchronisation via Firebase et Firestore.</p>
+                                <span class="badge">Flutter</span>
+                                <span class="badge">Dart</span>
+                                <span class="badge">Firebase</span>
+                            </div>
+                            <div class="card-footer bg-white border-0 pb-3">
+                                <a href="https://github.com/fireball1276/PatientZero" target="_blank"
+                                    class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le
+                                    projet</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                            <img src="../media/capture-tableauPer-mobile.png" class="card-img-top"
+                                alt="Capture du tableau periodique">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">Tableau Periodique</h3>
+                                <p class="card-text">Tableau périodique interactif sur mobile permettant de simuler les
+                                    propriétés
+                                    thermodynamiques et d'inspecter les orbitales de chaque élément.</p>
+                                <span class="badge">Flutter</span>
+                                <span class="badge">Dart</span>
+                            </div>
+                            <div class="card-footer bg-white border-0 pb-3">
+                                <a href="https://github.com/fireball1276/TableauPeriodique" target="_blank"
+                                    class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le
+                                    projet</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                            <img src="../media/capture-election-mobile.png" class="card-img-top capture-mobile"
+                                alt="Capture de simulation d'élection mobile">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">Simulation d'élection</h3>
+                                <p class="card-text">Simple Application mobile de simulation d'élection (en localhost),
+                                    permettant
+                                    aux utilisateurs de voter et de suivre les résultats à l'aide d'un simple graphique.</p>
+                                <span class="badge">Flutter</span>
+                                <span class="badge">Dart</span>
+                            </div>
+                            <div class="card-footer bg-white border-0 pb-3">
+                                <a href="https://github.com/fireball1276/ExerciceElection" target="_blank"
+                                    class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le
+                                    projet</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                            <img src="../media/capture-thelastmagician-jeux.png" class="card-img-top"
+                                alt="Capture de jeu video Godot - The Last Magician">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">The Last Magician</h3>
+                                <p class="card-text">Jeu vidéo d'un platformer 2D développé avec le moteur Godot, mettant en
+                                    scène
+                                    un magicien dans un monde fantastique ayant la capacité d'apprendre des pouvoirs
+                                    magiques
+                                    élémentaires et de posséder des animaux de compagnie.</p>
+                                <span class="badge">Godot</span>
+                                <span class="badge">C#</span>
+                            </div>
+                            <div class="card-footer bg-white border-0 pb-3">
+                                <a href="https://github.com/fireball1276/TheLastMagician" target="_blank"
+                                    class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le
+                                    projet</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                            <img src="../media/capture-bowlingalley-jeux.png" class="card-img-top"
+                                alt="Capture de jeu video Godot - BowlingAlley">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">Bowling Alley</h3>
+                                <p class="card-text">Jeu solo de bowling 3D développé avec le moteur Godot, permettant au
+                                    joueur de
+                                    lancer des boules de bowling et de faire tomber des quilles avec un système de pointage
+                                    et de
+                                    physique.</p>
+                                <span class="badge">Godot</span>
+                                <span class="badge">C#</span>
+                            </div>
+                            <div class="card-footer bg-white border-0 pb-3">
+                                <a href="https://github.com/fireball1276/BowlingAlley" target="_blank"
+                                    class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le
+                                    projet</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                            <img src="../media/capture-memorygame-jeux.png" class="card-img-top"
+                                alt="Capture de jeu video Godot - MemoryGame">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">Memory Game</h3>
+                                <p class="card-text">Jeu de mémoire 2D développé avec le moteur Godot, mettant en scène 8
+                                    cartes
+                                    d'un paquet de cartes placé aléatoirement afin de permettre au joueur de trouver des
+                                    paires dans
+                                    un nombre d'essais limité.</p>
+                                <span class="badge">Godot</span>
+                                <span class="badge">C#</span>
+                            </div>
+                            <div class="card-footer bg-white border-0 pb-3">
+                                <a href="https://github.com/fireball1276/MemoryGame" target="_blank"
+                                    class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le
+                                    projet</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                            <img src="../media/capture-eatthecreeps-jeux.png" class="card-img-top"
+                                alt="Capture de jeu video Godot - EatTheCreeps">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">Eat the Creeps</h3>
+                                <p class="card-text">Jeu 2D développé avec le moteur Godot, où le joueur contrôle un
+                                    personnage
+                                    ayant pour but de manger des créatures dans un temps restreint.</p>
+                                <span class="badge">Godot</span>
+                                <span class="badge">C#</span>
+                            </div>
+                            <div class="card-footer bg-white border-0 pb-3">
+                                <a href="https://github.com/fireball1276/EatTheCreeps" target="_blank"
+                                    class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le
+                                    projet</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                            <img src="../media/capture-spaceshooter-jeux.png" class="card-img-top"
+                                alt="Capture de jeu video Godot - SpaceShooter">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">Space Shooter</h3>
+                                <p class="card-text">Jeu 2D développé avec le moteur Godot, implémentant la physique, où le
+                                    joueur
+                                    contrôle un vaisseau spatial et tire sur des astéroïdes afin de faire le plus grand
+                                    pointage.
+                                </p>
+                                <span class="badge">Godot</span>
+                                <span class="badge">C#</span>
+                            </div>
+                            <div class="card-footer bg-white border-0 pb-3">
+                                <a href="https://github.com/fireball1276/SpaceShooter" target="_blank"
+                                    class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le
+                                    projet</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                            <img src="../media/capture-edunova-site.png" class="card-img-top"
+                                alt="Capture de site Angular - ÉduNova">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">ÉduNova</h3>
+                                <p class="card-text">Application web créer sous Angular à l'aide de TypeScript mettant en
+                                    scène une
+                                    institution fictive d'éducation proposant des formations.</p>
+                                <span class="badge">Angular</span>
+                                <span class="badge">TypeScript</span>
+                                <span class="badge">HTML</span>
+                                <span class="badge">CSS</span>
+                            </div>
+                            <div class="card-footer bg-white border-0 pb-3">
+                                <a href="https://github.com/fireball1276/EduNova" target="_blank"
+                                    class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le
+                                    projet</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                            <img src="../media/capture-biblioNumerique-site.png" class="card-img-top"
+                                alt="Capture de site Angular - Bibliothèque">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">Bibliothèque numérique</h3>
+                                <p class="card-text">Simple application web créer sous Angular à l'aide de TypeScript
+                                    mettant en
+                                    scène une bibliothèque fictive permettant de gérer plusieurs collections de livres.</p>
+                                <span class="badge">Angular</span>
+                                <span class="badge">TypeScript</span>
+                                <span class="badge">HTML</span>
+                                <span class="badge">CSS</span>
+                            </div>
+                            <div class="card-footer bg-white border-0 pb-3">
+                                <a href="https://github.com/fireball1276/BiblioNumerique" target="_blank"
+                                    class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le projet</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                            <img src="../media/avatar-assis.jpg" class="card-img-top" alt="Avatar assis de Vincent">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">Portfolio de Vincent</h3>
+                                <p class="card-text">Application web simple du portfolio</p>
+                                <span class="badge">HTML</span>
+                                <span class="badge">CSS</span>
+                                <span class="badge">JavaScript</span>
+                                
+                            </div>
+                            <div class="card-footer bg-white border-0 pb-3">
+                                <a href="https://github.com/fireball1276/fireball1276.github.io" target="_blank"
+                                    class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i>Visualiser le projet</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
+                            <!-- Image créer par CHUTTERSNAP et publié sur Unsplash: https://unsplash.com/fr/@chuttersnap -->
+                            <img src="../media/avenir.jpg" class="card-img-top" alt="Projets à venir">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">Projets à venir</h3>
+                                <p class="card-text">De futurs projets seront ajoutés à la liste.</p>
+                                <span class="badge">À voir</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="align-items-center d-flex justify-content-center">
+                    <a class="design-btn" href="/"><i class="bi bi-arrow-left me-2 quitterIcons-btn"></i>Quitter la page</a>
+                </div>
+            </div>
+        </main>
+
+        <!-- Bootstrap Bundle JS -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+            crossorigin="anonymous"></script>
+    </body>
+</html>
